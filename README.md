@@ -8,7 +8,7 @@ The engine allows users to:
 - Calculate Average Grade
 - Find top Students
 - Use a dataset of 10–15 students
-- Use one additional analysis function
+- Use one additional performance analysis function
 
 ## Display 
 - Shows student ID inside the program output header.
